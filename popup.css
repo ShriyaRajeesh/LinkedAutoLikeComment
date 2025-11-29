@@ -1,0 +1,29 @@
+body {
+    width: 250px;
+    padding: 10px;
+    font-family: Arial;
+}
+
+input {
+    width: 225px;
+    padding: 5px;
+    margin-bottom: 10px;
+    margin-top: 3px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: gray;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+button.enabled {
+    background: #0073b1;
+    cursor: pointer;
+    opacity: 1;
+}

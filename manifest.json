@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "LinkedIn Auto Reactor",
+    "version": "1.0",
+    "description": "Automatically  like and comment on any number of LinkedIn feed posts.",
+    "permissions": [
+    "tabs", 
+    "scripting", 
+    "activeTab"
+    ],
+    "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinkedIn Auto Reactor"
+    }
+}
